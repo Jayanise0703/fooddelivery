@@ -1,0 +1,3 @@
+FROM openjdk:17-jdk-slim
+COPY food-delivery.jar food-delivery.jar
+ENTRYPOINT ["java","-jar","/food-delivery.jar"]
